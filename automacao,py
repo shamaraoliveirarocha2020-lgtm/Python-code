@@ -1,0 +1,13 @@
+import pyautogui
+import time
+for i in range(2):
+    pyautogui.PAUSE = 2
+    pyautogui.press("win")
+    pyautogui.write('whatsapp')
+    pyautogui.press("enter")
+    pyautogui.click(x=409, y=143)
+    pyautogui.write("voce")
+    pyautogui.press("enter")
+    pyautogui.write(".")
+    pyautogui.press("enter")
+    pyautogui.click(x=1894, y=4)
